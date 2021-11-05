@@ -10,7 +10,7 @@ La metodología es eminentemente práctica, así que seréis vosotros mismos los
 
 [**Guía del curso**](https://rpubs.com/JoaquinPlanelles/828761)
 
-# Unidad 1. tidyverse
+## Unidad 1. tidyverse
 
 Se denomina tidyverse a un conjunto de librerías de R concebidas para el trabajo en Ciencia de Datos.
 En estas librerías están programadas una serie de funciones que facilitan el trabajo en las distintas fases del ciclo del dato: recogida de la información, tratamiento y difusión de resultados.
