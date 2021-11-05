@@ -15,3 +15,5 @@ La metodología es eminentemente práctica, así que seréis vosotros mismos los
 Se denomina tidyverse a un conjunto de librerías de R concebidas para el trabajo en Ciencia de Datos.
 En estas librerías están programadas una serie de funciones que facilitan el trabajo en las distintas fases del ciclo del dato: recogida de la información, tratamiento y difusión de resultados.
 En este curso vamos a familiarizarnos con varias de estas librerías, concebidas para el trabajo en las fases centrales (tratamiento) del ciclo del dato.
+
+[**tidyverse**](https://rpubs.com/JoaquinPlanelles/828761)
