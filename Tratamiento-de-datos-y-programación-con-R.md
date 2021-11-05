@@ -1,5 +1,5 @@
 
-# Bienvenidos al curso
+## Bienvenidos al curso
 
 ¡Bienvenidos! Somos Isabel y Joaquín, los autores/docentes de este curso **Tratamiento de datos y programación con R**. 
 
